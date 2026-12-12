@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+
+<html lang="bn">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#7c3aed" name="theme-color"/>
+<title>ঘরে বসে ইনকাম করুন — Gateway Agent হন — MFS Freelance</title>
+<link href="assets/img/logos/wallet.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--primary:#7c3aed;--primary-rgb:124,58,237;--grad-a:#4c1d95;--grad-b:#9f5bff;--bg:#f5f2ff;--accent:#ec4899;--accent-rgb:236,72,153;--ink:#1D1B4B;--muted:#6B7194;--card:#FFFFFF;--line:#ECEBFA}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins','Hind Siliguri',sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.brand img{width:40px;height:40px;border-radius:12px}
+.brand span{font-size:1.06rem;line-height:1.1}
+.brand small{display:block;font-size:.64rem;font-weight:600;color:var(--muted)}
+.nav-actions{display:flex;gap:10px}
+/* v2.0.5: ভাষা টগল (বাংলা / EN) — ল্যান্ডিং পেজেই সাইটের ভাষা বদলানো যাবে */
+.lang-toggle{display:inline-flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:.76rem;color:var(--muted);background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;transition:color .15s,border-color .15s,box-shadow .15s}
+.lang-toggle:hover{color:var(--primary);border-color:rgba(var(--primary-rgb),.55);box-shadow:0 6px 16px rgba(var(--primary-rgb),.12)}
+.lang-toggle i{font-size:.7rem}
+@media (max-width:540px){.nav{flex-wrap:wrap;row-gap:10px}.nav .btn-auth{padding:10px 15px;font-size:.82rem}.lang-toggle{padding:8px 12px;font-size:.7rem}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;cursor:pointer;text-decoration:none;font-weight:700;font-size:.92rem;padding:12px 24px;border-radius:999px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn-accent{background:linear-gradient(110deg,var(--primary),var(--accent));color:#fff;box-shadow:0 12px 26px rgba(var(--primary-rgb),.3)}
+.btn-white{background:#fff;color:var(--primary)}
+/* v2.0.3: স্টাইলিশ লগইন / রেজিস্ট্রেশন বাটন (রকেট আইকন বাদ — নতুন ইউনিক ডিজাইন) */
+.btn-auth{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:none;cursor:pointer;text-decoration:none;font-weight:800;font-size:.9rem;padding:11px 22px;border-radius:999px;transition:transform .18s,box-shadow .18s,border-color .18s}
+.btn-auth .bic{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.68rem;flex:0 0 auto;transition:transform .2s}
+.btn-auth:hover{transform:translateY(-2px)}
+.btn-auth:hover .bic{transform:translateX(4px)}
+.btn-reg{background:linear-gradient(110deg,var(--primary),var(--accent));color:#fff;box-shadow:0 12px 28px rgba(var(--primary-rgb),.38)}
+.btn-reg .bic{background:rgba(255,255,255,.24);color:#fff}
+.btn-reg::after{content:"";position:absolute;top:0;left:-90%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:btnShine 3.4s infinite}
+.btn-login{background:rgba(255,255,255,.82);color:var(--primary);border:1.5px solid rgba(var(--primary-rgb),.24);backdrop-filter:blur(6px);box-shadow:0 8px 22px rgba(29,27,75,.08)}
+.btn-login .bic{background:rgba(var(--primary-rgb),.12);color:var(--primary)}
+.btn-login:hover{border-color:rgba(var(--primary-rgb),.65);box-shadow:0 12px 26px rgba(var(--primary-rgb),.2)}
+.btn-band{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;font-size:1rem;padding:14px 30px;border-radius:999px;background:#fff;color:var(--primary);box-shadow:0 14px 32px rgba(29,27,75,.2);transition:transform .18s}
+.btn-band .bic{width:27px;height:27px;border-radius:50%;background:rgba(var(--primary-rgb),.12);display:grid;place-items:center;font-size:.7rem;transition:transform .2s}
+.btn-band:hover{transform:translateY(-2px)}
+.btn-band:hover .bic{transform:translateX(4px)}
+.btn-band::after{content:"";position:absolute;top:0;left:-90%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(var(--primary-rgb),.14),transparent);transform:skewX(-20deg);animation:btnShine 3.4s infinite}
+@keyframes btnShine{0%{left:-90%}52%{left:140%}100%{left:140%}}
+.hero{position:relative;padding:34px 0 26px;background:
+  radial-gradient(720px 340px at 12% -4%, rgba(233,53,193,.10), transparent 70%),
+  radial-gradient(760px 380px at 96% 4%, rgba(124,58,237,.10), transparent 72%), var(--bg)}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:7px 15px;font-size:.76rem;font-weight:700;color:var(--accent);box-shadow:0 6px 18px rgba(29,27,75,.08)}
+h1.big{font-size:clamp(1.95rem,5.2vw,3.15rem);line-height:1.18;font-weight:800;margin:16px 0 14px;letter-spacing:-.4px}
+h1.big .hb{color:var(--accent)}
+.sub{font-size:.98rem;color:var(--muted);line-height:1.75;margin-bottom:22px;max-width:560px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}
+.trust span{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;color:#27AE60}
+/* phone mock */
+.mock-wrap{display:flex;justify-content:center;margin-top:30px}
+.mock{background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.8);border-radius:30px;padding:16px;box-shadow:0 30px 70px rgba(29,27,75,.18);backdrop-filter:blur(6px);width:min(420px,100%)}
+.mock .m-top{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:10px}
+.mock .dot{width:10px;height:10px;border-radius:50%;background:#27AE60}
+.bal-card{background:linear-gradient(140deg,var(--grad-a),var(--grad-b));border-radius:22px;padding:18px;color:#fff;position:relative;overflow:hidden}
+.bal-card .bc-head{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;font-weight:600;opacity:.95}
+.live-pill{background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:3px 12px;font-size:.62rem;font-weight:800;letter-spacing:1px}
+.bal-card .bc-amt{font-size:2rem;font-weight:800;margin:8px 0 2px}
+.bal-card .bc-com{font-size:.76rem;opacity:.9;margin-bottom:12px}
+.bal-card .bc-btns{display:flex;gap:8px}
+.bal-card .bc-btns span{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:10px;padding:8px 12px;font-size:.72rem;font-weight:700}
+.mock-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.mock-stats div{background:#fff;border-radius:14px;padding:12px 14px}
+.mock-stats small{font-size:.66rem;color:var(--muted);font-weight:600;display:block}
+.mock-stats b{font-size:1.05rem}
+.mock-live{background:#fff;border-radius:14px;margin-top:10px;padding:12px 14px}
+.mock-live .ml-head{display:flex;justify-content:space-between;font-size:.74rem;font-weight:800;color:var(--primary);margin-bottom:8px}
+.ml-row{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.8rem;font-weight:600}
+.ml-row:last-child{border:none}
+.ml-row .ic{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-size:.72rem;flex:0 0 auto}
+.ml-row small{display:block;font-size:.62rem;color:var(--muted);font-weight:600}
+.ml-row .amt{margin-left:auto;font-weight:800}
+.amt-in{color:#16A36A}.amt-out{color:#F04470}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:9px 18px;font-size:.78rem;font-weight:800;color:var(--ink);box-shadow:0 10px 26px rgba(29,27,75,.14);margin:26px auto 0}
+.hero-badge b{color:var(--accent)}
+.hero-foot{display:flex;justify-content:center}
+/* stars */
+.star{position:absolute;color:#C9C4F2;font-size:.9rem;opacity:.75;pointer-events:none}
+/* sections */
+.sec{padding:42px 0 10px}
+.sec-title{text-align:center;font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800;margin-bottom:8px;letter-spacing:-.3px}
+.sec-sub{text-align:center;color:var(--muted);margin-bottom:30px;font-size:.94rem;line-height:1.7}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat-card{background:var(--card);border-radius:22px;padding:26px 22px;box-shadow:0 12px 30px rgba(29,27,75,.07)}
+.stat-card .sic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:1rem;margin-bottom:18px}
+.stat-card b{display:block;font-size:1.9rem;font-weight:800;letter-spacing:-.5px}
+.stat-card span{font-size:.86rem;color:var(--muted);font-weight:600}
+.stat-wide{grid-column:1/-1;background:linear-gradient(120deg,var(--grad-a),var(--grad-b));color:#fff;border-radius:22px;padding:26px;box-shadow:0 16px 36px rgba(11,123,91,.25)}
+.stat-wide b{display:block;font-size:1.3rem;margin-bottom:4px}
+.stat-wide span{font-size:.9rem;opacity:.92;font-weight:600}
+/* services */
+.svc-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.svc{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 10px 26px rgba(29,27,75,.07);display:flex;gap:14px;align-items:center}
+.svc .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff;font-size:1.1rem;flex:0 0 auto;overflow:hidden}
+.svc .ic img{width:100%;height:100%;object-fit:cover;display:block;border-radius:14px}
+.svc b{font-size:.98rem;display:block}
+.svc span{font-size:.82rem;color:var(--muted);font-weight:600}
+/* partners */
+.pt-pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-size:.78rem;font-weight:700;color:var(--primary);box-shadow:0 6px 16px rgba(29,27,75,.06)}
+.pt-pill .fire{color:#F59E0B}
+.pt-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.pt-card{background:var(--card);border-radius:20px;padding:18px 14px;box-shadow:0 10px 26px rgba(29,27,75,.07);display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);min-width:0;position:relative}
+.pt-logo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:.7rem;letter-spacing:.3px;flex:0 0 auto;overflow:hidden}
+.pt-logo img{width:100%;height:100%;object-fit:cover;display:block}
+.pt-card .pt-info{flex:1;min-width:0;padding-bottom:14px}
+.pt-card b{display:block;font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pt-card span{font-size:.66rem;color:var(--muted);font-weight:600;white-space:nowrap}
+.pt-live{position:absolute;top:auto;bottom:12px;right:12px;display:inline-flex;align-items:center;gap:5px;font-size:.58rem;font-weight:800;color:#16A36A;background:#EAF7F0;border-radius:999px;padding:3px 8px;flex:0 0 auto}
+/* v2.0.6: গেম স্ক্রলিং সারি — গ্রিডের উপরে দুই সারি কার্ড অটোমেটিক স্ক্রল করবে (স্ক্রিনশটের মতো);
+   ১ম সারি বাম→ডান, ২য় সারি ডান→বাম; গতি কার্ড সংখ্যা অনুযায়ী আপন-আপনি ঠিক হয় */
+.pm{overflow:hidden;margin-top:26px;display:grid;gap:14px;padding:2px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.pm-row{display:flex;width:max-content;will-change:transform;animation:pmScroll var(--pm-dur,34s) linear infinite}
+.pm-row.rev{animation-direction:reverse}
+.pm:hover .pm-row{animation-play-state:paused}
+.pm-set{display:flex;flex:0 0 auto}
+.pm-card{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:20px;padding:14px 30px 14px 14px;box-shadow:0 10px 26px rgba(29,27,75,.07);flex:0 0 auto;margin-right:14px}
+.pm-card .pt-logo{width:54px;height:54px;font-size:.8rem}
+.pm-card .pm-info{min-width:0}
+.pm-card .pm-name{display:block;font-size:.96rem;font-weight:800;white-space:nowrap}
+.pm-card .pm-sub{display:block;font-size:.68rem;color:var(--muted);font-weight:600;white-space:nowrap}
+@keyframes pmScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* cta band */
+.cta-band{background:linear-gradient(120deg,var(--grad-a),var(--grad-b));border-radius:26px;padding:38px 24px;text-align:center;color:#fff;box-shadow:0 20px 44px rgba(11,123,91,.3)}
+.cta-band h2{font-size:1.5rem;margin-bottom:10px}
+.cta-band p{opacity:.94;margin-bottom:20px;font-size:.94rem}
+/* secure cards */
+.sec-grid{display:grid;grid-template-columns:1fr;gap:14px}
+.sec-card{position:relative;background:var(--card);border-radius:20px;padding:24px 20px 20px;box-shadow:0 10px 26px rgba(29,27,75,.07)}
+.sec-card .tag{position:absolute;top:0;right:14px;transform:translateY(-50%);background:#DCFCE7;color:#15803D;font-size:.62rem;font-weight:800;border-radius:999px;padding:4px 12px;letter-spacing:.3px}
+.sec-card .ic{width:44px;height:44px;border-radius:13px;background:#EEF0FF;color:var(--primary);display:grid;place-items:center;font-size:1rem;margin-bottom:14px}
+.sec-card b{display:block;font-size:1.02rem;margin-bottom:6px}
+.sec-card p{font-size:.86rem;color:var(--muted);line-height:1.65}
+/* footer */
+.foot{background:#fff;border-radius:26px 26px 0 0;margin-top:46px;padding:34px 0 24px;box-shadow:0 -10px 40px rgba(29,27,75,.06)}
+.f-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.f-brand img{width:38px;height:38px;border-radius:11px}
+.f-brand b{font-size:1.02rem}
+.f-desc{font-size:.86rem;color:var(--muted);line-height:1.7;max-width:560px}
+.f-pill{display:inline-flex;align-items:center;gap:8px;background:#EAF7F0;color:#16A36A;border-radius:999px;padding:7px 16px;font-size:.74rem;font-weight:700;margin:14px 0 20px}
+.f-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f-cols h4{font-size:.92rem;margin-bottom:10px}
+.f-cols a{display:block;color:var(--muted);text-decoration:none;font-size:.86rem;padding:4px 0}
+.copy{text-align:center;color:#9BA2B8;font-size:.76rem;padding-top:22px;border-top:1px solid var(--line);margin-top:22px}
+/* floating chat */
+.chat-fab{position:fixed;right:16px;bottom:18px;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#7C5CFF,#4F35F5);color:#fff;display:grid;place-items:center;font-size:1.25rem;text-decoration:none;box-shadow:0 14px 30px rgba(79,53,245,.45);z-index:180}
+/* toasts */
+.toast-stack{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:200;display:grid;gap:8px;width:min(92vw,420px);pointer-events:none}
+.toast-mini{background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 12px 34px rgba(16,23,54,.18);padding:12px 16px;font-size:.86rem;font-weight:600;display:flex;gap:10px;align-items:center;animation:slideIn .3s}
+.toast-mini i{color:var(--grad-a)}
+/* v2.0.1: live bubble floats bottom-left — never on top of the header, never blocks taps */
+#liveActivityStack{top:auto;bottom:110px;left:14px;right:auto;transform:none;width:min(78vw,340px)}
+.toast-mini .live-tag{color:var(--grad-a);background:#EAF7F0;border-radius:6px;padding:1px 6px;font-size:.6rem;letter-spacing:.5px;margin-right:6px;font-weight:700}
+@keyframes slideIn{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:none}}
+@media(max-width:860px){
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .pt-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .pt-grid{grid-template-columns:1fr 1fr}
+  .stat-card b{font-size:1.5rem}
+  .btn{padding:11px 20px;font-size:.88rem}
+  .nav-actions .btn-auth{padding:9px 14px;font-size:.8rem}
+}
+@media(prefers-reduced-motion:reduce){.btn:hover,.btn-auth:hover,.btn-band:hover{transform:none}.btn-reg::after,.btn-band::after{animation:none}.pm-row{animation:none}}
+</style>
+
+
+<style>.demo-disclaimer{background:#21134b;color:#fff;text-align:center;padding:9px 16px;font-size:12px;font-weight:600}.demo-disclaimer a{color:white}</style></head>
+<body><div class="demo-disclaimer" role="note">ডেমো সংস্করণ · নিচের সংখ্যা ও লেনদেন নমুনা; লাইভ আর্থিক সেবা সংযুক্ত নয়।</div>
+<div class="hero">
+<i class="fa-solid fa-star star" style="top:150px;left:6%"></i>
+<i class="fa-solid fa-star star" style="top:90px;right:10%;font-size:.7rem"></i>
+<i class="fa-solid fa-star star" style="top:420px;left:3%;font-size:.7rem"></i>
+<i class="fa-solid fa-star star" style="top:540px;right:5%"></i>
+<div class="wrap">
+<nav class="nav">
+<div class="brand">
+<img alt="" src="assets/img/logos/wallet.svg"/>
+<div><span>MFS Freelance</span><small>Payment Gateway &amp; Agent Network</small></div>
+</div>
+<div class="nav-actions">
+<a class="lang-toggle" href="/?lang=en" title="Switch to English"><i class="fa-solid fa-globe"></i> EN</a>
+<a class="btn-auth btn-login" href="/login.php">লগইন <span class="bic"><i class="fa-solid fa-arrow-right-to-bracket"></i></span></a>
+<a class="btn-auth btn-reg" href="/register.php">রেজিস্ট্রেশন <span class="bic"><i class="fa-solid fa-arrow-right"></i></span></a>
+</div>
+</nav>
+<section class="hero-inner" style="text-align:center;padding-top:16px">
+<span class="kicker"><i class="fa-solid fa-star" style="font-size:.68rem"></i> বাংলাদেশের #১ ওয়ালেট প্ল্যাটফর্ম</span>
+<h1 class="big">বিশ্বস্ত <span class="hb">পেমেন্ট নেটওয়ার্ক</span><br/>এজেন্ট প্ল্যাটফর্ম</h1>
+<p class="sub" style="margin-left:auto;margin-right:auto">ব্লকচেইন দ্বারা সুরক্ষিত Deposit এবং Withdraw যাচাইকরণের সাথে ৬ নিরাপদ স্টেজিং সকল নেটওয়ার্ক এনডোর্সমেন্ট রিস্টোর-এর ব্যাতায়।</p>
+<div class="hero-cta" style="justify-content:center">
+<a class="btn-auth btn-reg" href="/register.php" style="font-size:1.02rem;padding:14px 32px">রেজিস্ট্রেশন <span class="bic"><i class="fa-solid fa-arrow-right"></i></span></a>
+<a class="btn-auth btn-login" href="/login.php" style="font-size:1rem;padding:14px 28px">লগইন <span class="bic"><i class="fa-solid fa-arrow-right-to-bracket"></i></span></a>
+</div>
+<div class="trust" style="justify-content:center">
+<span><i class="fa-solid fa-user-shield"></i> KYC ভেরিফায়াড</span>
+<span><i class="fa-solid fa-lock"></i> এনক্রিপ্টেড</span>
+<span><i class="fa-solid fa-circle-check"></i> ইনস্ট্যান্ট রিলিজ</span>
+</div>
+</section>
+<div class="mock-wrap">
+<div class="mock">
+<div class="m-top"><span>৩:৪১</span><span class="dot"></span></div>
+<div class="bal-card">
+<div class="bc-head"><span><i class="fa-solid fa-wallet"></i> মূল ব্যালেন্স</span><span class="live-pill">LIVE</span></div>
+<div class="bc-amt">৳ ২৪,৪৬২.০০</div>
+<div class="bc-com">কমিশন: ৳ ১,২৪৯.৬০</div>
+<div class="bc-btns"><span>ব্যালেন্স যোগ</span><span>উত্তোলন</span><span>গেটওয়ে</span></div>
+</div>
+<div class="mock-stats">
+<div><small>আজকের কমিশন</small><b style="color:#16A36A">৳ ৭২০</b></div>
+<div><small>মোট কমিশন</small><b style="color:#16A36A">৳ ১,২৮০</b></div>
+<div><small>আজকের ডিপোজিট</small><b>৳ ৬,০০০</b></div>
+<div><small>আজকের উত্তোলন</small><b>৳ ৪,২০০</b></div>
+</div>
+<div class="mock-live">
+<div class="ml-head"><span><i class="fa-solid fa-wave-square"></i> লাইভ অ্যাক্টিভিটি</span><span style="color:var(--muted)">সব দেখুন ›</span></div>
+<div class="ml-row"><span class="ic" style="background:#E2136E;color:#fff"><i class="fa-solid fa-arrow-up"></i></span><div>ডিপোজিট<small>bKash</small></div><span class="amt amt-in">+৳ ৬,০০০</span></div>
+<div class="ml-row"><span class="ic" style="background:#FEF4E2;color:#F6921E"><i class="fa-solid fa-clock"></i></span><div>উত্তোলন<small>Nagad</small></div><span class="amt amt-in">+৳ ১,০০০</span></div>
+<div class="ml-row"><span class="ic" style="background:#8C3494;color:#fff"><i class="fa-solid fa-arrow-up"></i></span><div>ডিপোজিট<small>Rocket</small></div><span class="amt amt-in">+৳ ৩,০০০</span></div>
+</div>
+</div>
+</div>
+<div class="hero-foot">
+<span class="hero-badge"><i class="fa-solid fa-fire" style="color:#F59E0B"></i> ৩ বছরের বিশ্বস্ত · <b>২০,০০০+ এজেন্ট</b></span>
+</div>
+</div>
+</div>
+<!-- ======= stats ======= -->
+<section class="sec" id="stats">
+<div class="wrap">
+<div class="stats-grid">
+<div class="stat-card">
+<span class="sic" style="background:linear-gradient(135deg,#7C3AED,#7C3AEDCC)"><i class="fa-solid fa-users"></i></span>
+<b>২০,০০০+</b><span>সক্রিয় এজেন্ট</span>
+</div>
+<div class="stat-card">
+<span class="sic" style="background:linear-gradient(135deg,#3B82F6,#3B82F6CC)"><i class="fa-solid fa-award"></i></span>
+<b>৩+ Yrs</b><span>অভিজ্ঞতা</span>
+</div>
+<div class="stat-card">
+<span class="sic" style="background:linear-gradient(135deg,#E2136E,#E2136ECC)"><i class="fa-solid fa-sack-dollar"></i></span>
+<b>১ কোটি+</b><span>Total Transaction</span>
+</div>
+<div class="stat-card">
+<span class="sic" style="background:linear-gradient(135deg,#16A36A,#16A36ACC)"><i class="fa-solid fa-shield-heart"></i></span>
+<b>৯৯.৯%</b><span>Uptime &amp; Trust</span>
+</div>
+<div class="stat-wide"><b><i class="fa-solid fa-medal"></i> #1 Trusted Platform</b><span>বাংলাদেশের শীর্ষ ওয়ালেট নেটওয়ার্ক</span></div>
+</div>
+</div>
+</section>
+<!-- ======= services ======= -->
+<section class="sec" id="services">
+<div class="wrap">
+<h2 class="sec-title">বিশ্বস্ত পেন্ডিংয়াল</h2>
+<p class="sec-sub">১৪+ Betting Site এর সাথে authorized partnership</p>
+<div class="svc-grid">
+<div class="svc">
+<span class="ic" style="background:#e2136e"><img alt="" onerror="this.remove()" src="uploads/logos/20261126_f30ac801295645fd.png"/></span>
+<div><b>bKash</b><span>Personal/Merchant/Agent সাপোর্ট</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#f6921e"><img alt="" onerror="this.remove()" src="uploads/logos/20261126_764763902b427ac9.png"/></span>
+<div><b>Nagad</b><span>Personal/Merchant/Agent সাপোর্ট</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#8c3494"><img alt="" onerror="this.remove()" src="uploads/logos/20261126_2e07e603a4bbb9ef.png"/></span>
+<div><b>Rocket</b><span>Personal/Merchant/Agent সাপোর্ট</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#F0B90B"><i class="fa-solid fa-coins"></i></span>
+<div><b>Binance</b><span>USD পেমেন্ট সাপোর্ট</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#3D9BF0"><i class="fa-solid fa-users-gear"></i></span>
+<div><b>Agent Manager</b><span>এজেন্ট রিয়ামো ও ম্যানেজমেন্ট</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#7C3AED"><i class="fa-solid fa-chart-line"></i></span>
+<div><b>Commission Tracking</b><span>রিয়েল-টাইম ট্র্যাকিং</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#3B82F6"><i class="fa-solid fa-receipt"></i></span>
+<div><b>Transaction History</b><span>সম্পূর্ণ লেনদেনের রেকর্ড</span></div>
+</div>
+<div class="svc">
+<span class="ic" style="background:#16A36A"><i class="fa-solid fa-id-card"></i></span>
+<div><b>KYC Verification</b><span>নিরাপদ পরিচয় যাচাইকরণ</span></div>
+</div>
+</div>
+</div>
+</section>
+<!-- ======= betting partners ======= -->
+<section class="sec" id="partners">
+<div class="wrap">
+<div style="text-align:center">
+<span class="pt-pill"><i class="fa-solid fa-user-group"></i> 14+ পেন্ডিংয়াল সাপোর্ট <span class="fire">🔥</span></span>
+<h2 class="sec-title" style="margin-top:14px">১৪টি বিশ্বস্ত Betting সাইট আমরা কাজ করি</h2>
+<p class="sec-sub" style="margin-bottom:6px">বাংলাদেশের জনপ্রিয় সকল প্ল্যাটফর্মে র্ফট Deposit ও Withdraw</p>
+</div>
+</div>
+<div class="pm">
+<div class="pm-row rev" style="--pm-dur:33.6s">
+<div class="pm-set"><div class="pm-card"><span class="pt-logo" style="background:#ef4444;position:relative"><span>CR</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_68248d24e66505b3.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Crickex</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#d946ef;position:relative"><span>JE</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3b6138d4e3dbf9d8.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JeetBuzz</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f59e0b;position:relative"><span>LU</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85a59e08f95cbd36.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Lucky9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#b91c1c;position:relative"><span>CK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_2b62208ffe929914.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CK444</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#0ea5e9;position:relative"><span>JA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_8e872fd848254bab.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JAYA9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#dc2626;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_15720ce406844594.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BAJI LIVE</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#7c3aed;position:relative"><span>MC</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_4a98c313d1a47e3d.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">MCW</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>CV</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_7aa5d8372c3e5056.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CV666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f97316;position:relative"><span>TK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_03c18d587d62227a.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">TK666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f6921e;position:relative"><span>NA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3baf66ff4a9a1f2c.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">NAGAD88</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#2563eb;position:relative"><span>1W</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_9abf6ec3dd26cec6.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">1WIN</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#16a34a;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85925395599053f3.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Banglabet</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>BD</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_eb8a7824165f5f16.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BD777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#e11d48;position:relative"><span>RO</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_89e17d108d7acfc7.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Royal777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div></div>
+<div aria-hidden="true" class="pm-set"><div class="pm-card"><span class="pt-logo" style="background:#ef4444;position:relative"><span>CR</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_68248d24e66505b3.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Crickex</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#d946ef;position:relative"><span>JE</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3b6138d4e3dbf9d8.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JeetBuzz</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f59e0b;position:relative"><span>LU</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85a59e08f95cbd36.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Lucky9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#b91c1c;position:relative"><span>CK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_2b62208ffe929914.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CK444</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#0ea5e9;position:relative"><span>JA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_8e872fd848254bab.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JAYA9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#dc2626;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_15720ce406844594.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BAJI LIVE</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#7c3aed;position:relative"><span>MC</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_4a98c313d1a47e3d.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">MCW</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>CV</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_7aa5d8372c3e5056.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CV666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f97316;position:relative"><span>TK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_03c18d587d62227a.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">TK666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f6921e;position:relative"><span>NA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3baf66ff4a9a1f2c.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">NAGAD88</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#2563eb;position:relative"><span>1W</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_9abf6ec3dd26cec6.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">1WIN</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#16a34a;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85925395599053f3.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Banglabet</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>BD</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_eb8a7824165f5f16.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BD777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#e11d48;position:relative"><span>RO</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_89e17d108d7acfc7.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Royal777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div></div>
+</div>
+<div class="pm-row" style="--pm-dur:42s;animation-delay:-17s">
+<div class="pm-set"><div class="pm-card"><span class="pt-logo" style="background:#ef4444;position:relative"><span>CR</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_68248d24e66505b3.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Crickex</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#d946ef;position:relative"><span>JE</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3b6138d4e3dbf9d8.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JeetBuzz</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f59e0b;position:relative"><span>LU</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85a59e08f95cbd36.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Lucky9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#b91c1c;position:relative"><span>CK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_2b62208ffe929914.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CK444</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#0ea5e9;position:relative"><span>JA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_8e872fd848254bab.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JAYA9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#dc2626;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_15720ce406844594.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BAJI LIVE</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#7c3aed;position:relative"><span>MC</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_4a98c313d1a47e3d.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">MCW</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>CV</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_7aa5d8372c3e5056.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CV666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f97316;position:relative"><span>TK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_03c18d587d62227a.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">TK666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f6921e;position:relative"><span>NA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3baf66ff4a9a1f2c.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">NAGAD88</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#2563eb;position:relative"><span>1W</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_9abf6ec3dd26cec6.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">1WIN</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#16a34a;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85925395599053f3.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Banglabet</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>BD</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_eb8a7824165f5f16.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BD777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#e11d48;position:relative"><span>RO</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_89e17d108d7acfc7.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Royal777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div></div>
+<div aria-hidden="true" class="pm-set"><div class="pm-card"><span class="pt-logo" style="background:#ef4444;position:relative"><span>CR</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_68248d24e66505b3.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Crickex</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#d946ef;position:relative"><span>JE</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3b6138d4e3dbf9d8.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JeetBuzz</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f59e0b;position:relative"><span>LU</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85a59e08f95cbd36.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Lucky9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#b91c1c;position:relative"><span>CK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_2b62208ffe929914.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CK444</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#0ea5e9;position:relative"><span>JA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_8e872fd848254bab.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">JAYA9</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#dc2626;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_15720ce406844594.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BAJI LIVE</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#7c3aed;position:relative"><span>MC</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_4a98c313d1a47e3d.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">MCW</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>CV</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_7aa5d8372c3e5056.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">CV666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f97316;position:relative"><span>TK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_03c18d587d62227a.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">TK666</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#f6921e;position:relative"><span>NA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3baf66ff4a9a1f2c.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">NAGAD88</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#2563eb;position:relative"><span>1W</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_9abf6ec3dd26cec6.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">1WIN</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#16a34a;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85925395599053f3.jpg" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Banglabet</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#eab308;position:relative"><span>BD</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_eb8a7824165f5f16.png" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">BD777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div><div class="pm-card"><span class="pt-logo" style="background:#e11d48;position:relative"><span>RO</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_89e17d108d7acfc7.webp" style="position:absolute;inset:0"/></span><div class="pm-info"><b class="pm-name">Royal777</b><span class="pm-sub">বিশ্বস্ত পার্টনার</span></div></div></div>
+</div>
+</div>
+<div class="wrap">
+<div class="pt-grid">
+<div class="pt-card">
+<span class="pt-logo" style="background:#ef4444;position:relative"><span>CR</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_68248d24e66505b3.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>Crickex</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#d946ef;position:relative"><span>JE</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3b6138d4e3dbf9d8.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>JeetBuzz</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#f59e0b;position:relative"><span>LU</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85a59e08f95cbd36.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>Lucky9</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#b91c1c;position:relative"><span>CK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_2b62208ffe929914.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>CK444</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#0ea5e9;position:relative"><span>JA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_8e872fd848254bab.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>JAYA9</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#dc2626;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_15720ce406844594.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>BAJI LIVE</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#7c3aed;position:relative"><span>MC</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_4a98c313d1a47e3d.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>MCW</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#eab308;position:relative"><span>CV</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_7aa5d8372c3e5056.webp" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>CV666</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#f97316;position:relative"><span>TK</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_03c18d587d62227a.webp" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>TK666</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#f6921e;position:relative"><span>NA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_3baf66ff4a9a1f2c.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>NAGAD88</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#2563eb;position:relative"><span>1W</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_9abf6ec3dd26cec6.jpg" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>1WIN</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#16a34a;position:relative"><span>BA</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_85925395599053f3.jpg" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>Banglabet</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#eab308;position:relative"><span>BD</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_eb8a7824165f5f16.png" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>BD777</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+<div class="pt-card">
+<span class="pt-logo" style="background:#e11d48;position:relative"><span>RO</span><img alt="" onerror="this.remove()" src="uploads/logos/20261130_89e17d108d7acfc7.webp" style="position:absolute;inset:0"/></span>
+<div class="pt-info"><b>Royal777</b><span>বিশ্বস্ত পার্টনার</span></div>
+<span class="pt-live"><i style="width:6px;height:6px;border-radius:50%;background:currentColor;display:inline-block"></i>LIVE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- ======= cta band ======= -->
+<section class="sec">
+<div class="wrap">
+<div class="cta-band">
+<h2>কেন MFS Freelance বেছে নেবেন?</h2>
+<p>অ্যান্ড্রয়েড, iOS এবং ডেস্কটপের জন্য উপলব্ধ সিমুলেটেড অভিজ্ঞতা — সম্পূর্ণ ফ্রি।</p>
+<a class="btn-band" href="/register.php">এখনই শুরু করুন <span class="bic"><i class="fa-solid fa-arrow-right"></i></span></a>
+</div>
+</div>
+</section>
+<!-- ======= security ======= -->
+<section class="sec" id="secure">
+<div class="wrap">
+<h2 class="sec-title">নিরাপত্তা ও আস্থা</h2>
+<p class="sec-sub">আপনার টাকা ও তথ্য — দুটোই সর্বোচ্চ মাত্রায় সুরক্ষিত</p>
+<div class="sec-grid">
+<div class="sec-card"><span class="tag">এনক্রিপ্টেড</span><span class="ic"><i class="fa-solid fa-lock"></i></span>
+<b>২৫৬-বিট SSL এনক্রিপশন</b>
+<p>আপনার সব তথ্য ও লেনদেন AES-256 এনক্রিপশন দিয়ে সুরক্ষিত — Bank-grade সিকিউরিটি স্ট্যান্ডার্ড।</p>
+</div>
+<div class="sec-card"><span class="tag">ভেরিফায়েড আইডেন্টিটি</span><span class="ic"><i class="fa-solid fa-id-card-clip"></i></span>
+<b>KYC আইডেন্টিটি ভেরিফিকেশন</b>
+<p>প্রতিটি এজেন্ট NID সাবমিট করে যাচাই করার পর অনুমোদিত ও দ্বায়িত্ববান হয়ে কাজের পরিধি পায়।</p>
+</div>
+<div class="sec-card"><span class="tag">সবসময় চালু</span><span class="ic"><i class="fa-solid fa-headset"></i></span>
+<b>২৪/৭ লাইভ সাপোর্ট</b>
+<p>যেকোনো সমস্যা Telegram বা Dashboard Chat-এ সরাসরি সাপোর্ট টিম — কখনো অসহায় হলে সাথে সাথেই সমাধান।</p>
+</div>
+<div class="sec-card"><span class="tag">সম্পূর্ণ স্বচ্ছ</span><span class="ic"><i class="fa-solid fa-eye"></i></span>
+<b>সম্পূর্ণ স্বচ্ছ নীতিমালা</b>
+<p>Terms, Privacy, Refund Policy — সবকিছু স্পষ্টভাবে উন্মুক্ত, কোনো লুকানো শর্ত নেই।</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ======= footer ======= -->
+<footer class="foot">
+<div class="wrap">
+<div class="f-brand">
+<img alt="" src="assets/img/logos/wallet.svg"/>
+<b>MFS Freelance পেমেন্ট গেটওয়ে</b>
+</div>
+<p class="f-desc">বাংলাদেশের এজেন্টদের জন্য একটি রিলায়েবল কমিশন-বেসড পেমেন্ট প্ল্যাটফর্ম — সকল লেনদেন এনক্রিপ্টেড ও KYC ভেরিফাইড নিয়মে পরিচালিত।</p>
+<span class="f-pill"><i class="fa-solid fa-shield-halved"></i> নিরাপদ · KYC ভেরিফাইড · অ্যাডমিন যাচাইকৃত</span>
+<div class="f-cols">
+<div>
+<h4>প্ল্যাটফর্ম</h4>
+<a href="/register.php">রেজিস্ট্রেশন</a>
+<a href="/login.php">লগইন</a>
+<a href="/info.html?section=rules">কিভাবে কাজ করে</a>
+<a href="/info.html?section=support">সাপোর্ট</a>
+</div>
+<div>
+<h4>কর্পোরেট</h4>
+<a href="/info.html?section=rules">Terms of Service</a>
+<a href="/info.html?section=rules">Privacy Policy</a>
+<a href="/info.html?section=kyc">KYC Policy</a>
+<a href="/info.html?section=support">Contact Us</a>
+</div>
+</div>
+<div class="copy">© 2026 MFS Freelance Payment Gateway · সকল লেনদেন এনক্রিপ্টেড কৌশলে সুরক্ষিত</div>
+</div>
+</footer>
+<a class="chat-fab" href="/info.html?section=support" rel="noopener"><i class="fa-solid fa-headset"></i></a>
+<!-- ======= Live activity toasts ======= -->
+<div class="toast-stack" id="liveActivityStack"></div>
+
+<script defer="True" src="/landing.js"></script></body>
+</html>

@@ -1,0 +1,138 @@
+{
+  "revision": 1,
+  "heroTitle": "বিশ্বস্ত পেমেন্ট নেটওয়ার্ক এজেন্ট প্ল্যাটফর্ম",
+  "heroDescription": "ব্লকচেইন দ্বারা সুরক্ষিত Deposit এবং Withdraw যাচাইকরণের সাথে ৬ নিরাপদ স্টেজিং সকল নেটওয়ার্ক এনডোর্সমেন্ট রিস্টোর-এর ব্যাতায়।",
+  "ctaTitle": "কেন MFS Freelance বেছে নেবেন?",
+  "ctaDescription": "অ্যান্ড্রয়েড, iOS এবং ডেস্কটপের জন্য উপলব্ধ সিমুলেটেড অভিজ্ঞতা — সম্পূর্ণ ফ্রি।",
+  "services": [
+    {
+      "name": "bKash",
+      "description": "Personal/Merchant/Agent সাপোর্ট",
+      "image": "uploads/logos/20261126_f30ac801295645fd.png",
+      "icon": "fa-circle",
+      "color": "#e2136e"
+    },
+    {
+      "name": "Nagad",
+      "description": "Personal/Merchant/Agent সাপোর্ট",
+      "image": "uploads/logos/20261126_764763902b427ac9.png",
+      "icon": "fa-circle",
+      "color": "#f6921e"
+    },
+    {
+      "name": "Rocket",
+      "description": "Personal/Merchant/Agent সাপোর্ট",
+      "image": "uploads/logos/20261126_2e07e603a4bbb9ef.png",
+      "icon": "fa-circle",
+      "color": "#8c3494"
+    },
+    {
+      "name": "Binance",
+      "description": "USD পেমেন্ট সাপোর্ট",
+      "image": "",
+      "icon": "fa-coins",
+      "color": "#F0B90B"
+    },
+    {
+      "name": "Agent Manager",
+      "description": "এজেন্ট রিয়ামো ও ম্যানেজমেন্ট",
+      "image": "",
+      "icon": "fa-users-gear",
+      "color": "#3D9BF0"
+    },
+    {
+      "name": "Commission Tracking",
+      "description": "রিয়েল-টাইম ট্র্যাকিং",
+      "image": "",
+      "icon": "fa-chart-line",
+      "color": "#7C3AED"
+    },
+    {
+      "name": "Transaction History",
+      "description": "সম্পূর্ণ লেনদেনের রেকর্ড",
+      "image": "",
+      "icon": "fa-receipt",
+      "color": "#3B82F6"
+    },
+    {
+      "name": "KYC Verification",
+      "description": "নিরাপদ পরিচয় যাচাইকরণ",
+      "image": "",
+      "icon": "fa-id-card",
+      "color": "#16A36A"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Crickex",
+      "image": "uploads/logos/20261130_68248d24e66505b3.png",
+      "color": "#ef4444"
+    },
+    {
+      "name": "JeetBuzz",
+      "image": "uploads/logos/20261130_3b6138d4e3dbf9d8.png",
+      "color": "#d946ef"
+    },
+    {
+      "name": "Lucky9",
+      "image": "uploads/logos/20261130_85a59e08f95cbd36.png",
+      "color": "#f59e0b"
+    },
+    {
+      "name": "CK444",
+      "image": "uploads/logos/20261130_2b62208ffe929914.png",
+      "color": "#b91c1c"
+    },
+    {
+      "name": "JAYA9",
+      "image": "uploads/logos/20261130_8e872fd848254bab.png",
+      "color": "#0ea5e9"
+    },
+    {
+      "name": "BAJI LIVE",
+      "image": "uploads/logos/20261130_15720ce406844594.png",
+      "color": "#dc2626"
+    },
+    {
+      "name": "MCW",
+      "image": "uploads/logos/20261130_4a98c313d1a47e3d.png",
+      "color": "#7c3aed"
+    },
+    {
+      "name": "CV666",
+      "image": "uploads/logos/20261130_7aa5d8372c3e5056.webp",
+      "color": "#eab308"
+    },
+    {
+      "name": "TK666",
+      "image": "uploads/logos/20261130_03c18d587d62227a.webp",
+      "color": "#f97316"
+    },
+    {
+      "name": "NAGAD88",
+      "image": "uploads/logos/20261130_3baf66ff4a9a1f2c.png",
+      "color": "#f6921e"
+    },
+    {
+      "name": "1WIN",
+      "image": "uploads/logos/20261130_9abf6ec3dd26cec6.jpg",
+      "color": "#2563eb"
+    },
+    {
+      "name": "Banglabet",
+      "image": "uploads/logos/20261130_85925395599053f3.jpg",
+      "color": "#16a34a"
+    },
+    {
+      "name": "BD777",
+      "image": "uploads/logos/20261130_eb8a7824165f5f16.png",
+      "color": "#eab308"
+    },
+    {
+      "name": "Royal777",
+      "image": "uploads/logos/20261130_89e17d108d7acfc7.webp",
+      "color": "#e11d48"
+    }
+  ],
+  "footerDescription": "বাংলাদেশের এজেন্টদের জন্য একটি রিলায়েবল কমিশন-বেসড পেমেন্ট প্ল্যাটফর্ম — সকল লেনদেন এনক্রিপ্টেড ও KYC ভেরিফাইড নিয়মে পরিচালিত।"
+}

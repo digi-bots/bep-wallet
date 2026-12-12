@@ -1,0 +1,134 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "en"
+        }
+      ],
+      "destination": "/index-en.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/dashboard.html"
+    },
+    {
+      "source": "/dashboard.php",
+      "destination": "/dashboard.html"
+    },
+    {
+      "source": "/login.php",
+      "destination": "/login.html"
+    },
+    {
+      "source": "/register.php",
+      "destination": "/register.html"
+    },
+    {
+      "source": "/forgot-password.php",
+      "destination": "/forgot-password.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/deposit.php",
+      "destination": "/dashboard.php?view=deposit",
+      "permanent": false
+    },
+    {
+      "source": "/withdraw.php",
+      "destination": "/dashboard.php?view=withdraw",
+      "permanent": false
+    },
+    {
+      "source": "/gateway.php",
+      "destination": "/dashboard.php?view=gateway",
+      "permanent": false
+    },
+    {
+      "source": "/vip.php",
+      "destination": "/dashboard.php?view=vip",
+      "permanent": false
+    },
+    {
+      "source": "/transactions.php",
+      "destination": "/dashboard.php?view=transactions",
+      "permanent": false
+    },
+    {
+      "source": "/insight.php",
+      "destination": "/dashboard.php?view=insight",
+      "permanent": false
+    },
+    {
+      "source": "/leaderboard.php",
+      "destination": "/dashboard.php?view=leaderboard",
+      "permanent": false
+    },
+    {
+      "source": "/account.php",
+      "destination": "/dashboard.php?view=account",
+      "permanent": false
+    },
+    {
+      "source": "/support.php",
+      "destination": "/dashboard.php?view=support",
+      "permanent": false
+    },
+    {
+      "source": "/settings.php",
+      "destination": "/dashboard.php?view=settings",
+      "permanent": false
+    },
+    {
+      "source": "/referrals.php",
+      "destination": "/dashboard.php?view=referrals",
+      "permanent": false
+    },
+    {
+      "source": "/statement.php",
+      "destination": "/dashboard.php?view=statement",
+      "permanent": false
+    },
+    {
+      "source": "/notifications.php",
+      "destination": "/dashboard.php?view=notifications",
+      "permanent": false
+    },
+    {
+      "source": "/kyc.php",
+      "destination": "/dashboard.php?view=kyc",
+      "permanent": false
+    },
+    {
+      "source": "/rules.php",
+      "destination": "/dashboard.php?view=rules",
+      "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
+      ]
+    }
+  ]
+}
